@@ -100,6 +100,7 @@ A total of 9 issues were closed in this release:
 
 <details>
 
+-   [`cfa768d`](https://github.com/stdlib-js/stdlib/commit/cfa768d31449f48928606f58152e948a912245ad) - **docs:** fix return annotation in `math/base/special/bernoulli` [(#16952)](https://github.com/stdlib-js/stdlib/pull/16952) _(by Kartik)_
 -   [`ca56d36`](https://github.com/stdlib-js/stdlib/commit/ca56d36805c551a504e4bca4e230c7090ff1650a) - **docs:** fix typo [(#16920)](https://github.com/stdlib-js/stdlib/pull/16920) _(by ItsAbir005)_
 -   [`14ef5a0`](https://github.com/stdlib-js/stdlib/commit/14ef5a0e9855baea02de8a0c501987a2fc053759) - **docs:** update example [(#16860)](https://github.com/stdlib-js/stdlib/pull/16860) _(by Tanu Saini)_
 -   [`b4c71e0`](https://github.com/stdlib-js/stdlib/commit/b4c71e050447cb4726c457388d250a862d1c99a2) - **chore:** clean-up [(#16778)](https://github.com/stdlib-js/stdlib/pull/16778) _(by Philipp Burckhardt)_
