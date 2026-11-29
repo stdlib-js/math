@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-28)
+## Unreleased (2026-11-29)
 
 <section class="features">
 
@@ -86,9 +86,9 @@
 
 ### Closed Issues
 
-A total of 9 issues were closed in this release:
+A total of 10 issues were closed in this release:
 
-[#2089](https://github.com/stdlib-js/stdlib/issues/2089), [#10846](https://github.com/stdlib-js/stdlib/issues/10846), [#12163](https://github.com/stdlib-js/stdlib/issues/12163), [#13033](https://github.com/stdlib-js/stdlib/issues/13033), [#13113](https://github.com/stdlib-js/stdlib/issues/13113), [#13157](https://github.com/stdlib-js/stdlib/issues/13157), [#15666](https://github.com/stdlib-js/stdlib/issues/15666), [#16586](https://github.com/stdlib-js/stdlib/issues/16586), [#16919](https://github.com/stdlib-js/stdlib/issues/16919)
+[#2089](https://github.com/stdlib-js/stdlib/issues/2089), [#10846](https://github.com/stdlib-js/stdlib/issues/10846), [#12163](https://github.com/stdlib-js/stdlib/issues/12163), [#13033](https://github.com/stdlib-js/stdlib/issues/13033), [#13113](https://github.com/stdlib-js/stdlib/issues/13113), [#13157](https://github.com/stdlib-js/stdlib/issues/13157), [#15666](https://github.com/stdlib-js/stdlib/issues/15666), [#16586](https://github.com/stdlib-js/stdlib/issues/16586), [#16783](https://github.com/stdlib-js/stdlib/issues/16783), [#16919](https://github.com/stdlib-js/stdlib/issues/16919)
 
 </section>
 
@@ -100,6 +100,7 @@ A total of 9 issues were closed in this release:
 
 <details>
 
+-   [`e5d18df`](https://github.com/stdlib-js/stdlib/commit/e5d18dff3b18cf5cd496aaf9535eababf5d8bf36) - **chore:** fix EditorConfig lint errors [(#16785)](https://github.com/stdlib-js/stdlib/pull/16785) _(by Deepanshu-Mehta)_
 -   [`cfa768d`](https://github.com/stdlib-js/stdlib/commit/cfa768d31449f48928606f58152e948a912245ad) - **docs:** fix return annotation in `math/base/special/bernoulli` [(#16952)](https://github.com/stdlib-js/stdlib/pull/16952) _(by Kartik)_
 -   [`ca56d36`](https://github.com/stdlib-js/stdlib/commit/ca56d36805c551a504e4bca4e230c7090ff1650a) - **docs:** fix typo [(#16920)](https://github.com/stdlib-js/stdlib/pull/16920) _(by ItsAbir005)_
 -   [`14ef5a0`](https://github.com/stdlib-js/stdlib/commit/14ef5a0e9855baea02de8a0c501987a2fc053759) - **docs:** update example [(#16860)](https://github.com/stdlib-js/stdlib/pull/16860) _(by Tanu Saini)_
@@ -529,7 +530,7 @@ A total of 9 issues were closed in this release:
 
 ### Contributors
 
-A total of 41 people contributed to this release. Thank you to the following contributors:
+A total of 42 people contributed to this release. Thank you to the following contributors:
 
 -   A Sivasubramanian Manoj
 -   Aashrith-Vellampalli
@@ -542,6 +543,7 @@ A total of 41 people contributed to this release. Thank you to the following con
 -   Aryan kumar
 -   Athan Reines
 -   Checkmate
+-   Deepanshu-Mehta
 -   Devansh Patel
 -   Divyanshu
 -   Gunj Joshi
