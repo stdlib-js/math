@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-29)
+## Unreleased (2026-11-30)
 
 <section class="features">
 
@@ -100,6 +100,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`70d5a6e`](https://github.com/stdlib-js/stdlib/commit/70d5a6e8cc4c89bd2a0f85b6556c501059457afc) - **docs:** fix return annotations [(#16992)](https://github.com/stdlib-js/stdlib/pull/16992) _(by Philipp Burckhardt)_
 -   [`e5d18df`](https://github.com/stdlib-js/stdlib/commit/e5d18dff3b18cf5cd496aaf9535eababf5d8bf36) - **chore:** fix EditorConfig lint errors [(#16785)](https://github.com/stdlib-js/stdlib/pull/16785) _(by Deepanshu-Mehta)_
 -   [`cfa768d`](https://github.com/stdlib-js/stdlib/commit/cfa768d31449f48928606f58152e948a912245ad) - **docs:** fix return annotation in `math/base/special/bernoulli` [(#16952)](https://github.com/stdlib-js/stdlib/pull/16952) _(by Kartik)_
 -   [`ca56d36`](https://github.com/stdlib-js/stdlib/commit/ca56d36805c551a504e4bca4e230c7090ff1650a) - **docs:** fix typo [(#16920)](https://github.com/stdlib-js/stdlib/pull/16920) _(by ItsAbir005)_
