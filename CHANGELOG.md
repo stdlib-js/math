@@ -100,6 +100,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`6627ca6`](https://github.com/stdlib-js/stdlib/commit/6627ca6a16525cc412657f929f252243b255f694) - **docs:** update table markup [(#17047)](https://github.com/stdlib-js/stdlib/pull/17047) _(by Muhammad Haris)_
 -   [`0fc5c18`](https://github.com/stdlib-js/stdlib/commit/0fc5c18f2082472b02bb7d12994820c8b911b18b) - **docs:** update table markup [(#17046)](https://github.com/stdlib-js/stdlib/pull/17046) _(by Muhammad Haris)_
 -   [`70d5a6e`](https://github.com/stdlib-js/stdlib/commit/70d5a6e8cc4c89bd2a0f85b6556c501059457afc) - **docs:** fix return annotations [(#16992)](https://github.com/stdlib-js/stdlib/pull/16992) _(by Philipp Burckhardt)_
 -   [`e5d18df`](https://github.com/stdlib-js/stdlib/commit/e5d18dff3b18cf5cd496aaf9535eababf5d8bf36) - **chore:** fix EditorConfig lint errors [(#16785)](https://github.com/stdlib-js/stdlib/pull/16785) _(by Deepanshu-Mehta)_
