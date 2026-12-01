@@ -100,6 +100,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`9bfb113`](https://github.com/stdlib-js/stdlib/commit/9bfb1131b22a421b4646715fe8f9b6889ab75c7a) - **refactor:** use `constants/float32/nan` in `math/base/special/heavisidef` [(#17021)](https://github.com/stdlib-js/stdlib/pull/17021) _(by Debojit Dey)_
 -   [`ebbcbbd`](https://github.com/stdlib-js/stdlib/commit/ebbcbbd476c0357de490fc720e137db7b3ec9965) - **refactor:** use `constants/float32/nan` in `math/base/special/bernoullif` [(#17040)](https://github.com/stdlib-js/stdlib/pull/17040) _(by Chirag Anand)_
 -   [`6627ca6`](https://github.com/stdlib-js/stdlib/commit/6627ca6a16525cc412657f929f252243b255f694) - **docs:** update table markup [(#17047)](https://github.com/stdlib-js/stdlib/pull/17047) _(by Muhammad Haris)_
 -   [`0fc5c18`](https://github.com/stdlib-js/stdlib/commit/0fc5c18f2082472b02bb7d12994820c8b911b18b) - **docs:** update table markup [(#17046)](https://github.com/stdlib-js/stdlib/pull/17046) _(by Muhammad Haris)_
@@ -534,7 +535,7 @@ A total of 10 issues were closed in this release:
 
 ### Contributors
 
-A total of 44 people contributed to this release. Thank you to the following contributors:
+A total of 45 people contributed to this release. Thank you to the following contributors:
 
 -   A Sivasubramanian Manoj
 -   Aashrith-Vellampalli
@@ -548,6 +549,7 @@ A total of 44 people contributed to this release. Thank you to the following con
 -   Athan Reines
 -   Checkmate
 -   Chirag Anand
+-   Debojit Dey
 -   Deepanshu-Mehta
 -   Devansh Patel
 -   Divyanshu
