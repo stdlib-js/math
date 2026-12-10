@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-01)
+## Unreleased (2026-12-10)
 
 <section class="features">
 
@@ -100,6 +100,8 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`85509d6`](https://github.com/stdlib-js/stdlib/commit/85509d62074b8044a71be25c6776efe248bc4052) - **docs:** clean-up [(#12473)](https://github.com/stdlib-js/stdlib/pull/12473) _(by Philipp Burckhardt)_
+-   [`170a8db`](https://github.com/stdlib-js/stdlib/commit/170a8db0dad8a4d899ec7c0a7068d0b641db06cb) - **refactor:** use `constants/float32/nan` in `math/base/special/atanhf` [(#17079)](https://github.com/stdlib-js/stdlib/pull/17079) _(by Chirag Anand)_
 -   [`9bfb113`](https://github.com/stdlib-js/stdlib/commit/9bfb1131b22a421b4646715fe8f9b6889ab75c7a) - **refactor:** use `constants/float32/nan` in `math/base/special/heavisidef` [(#17021)](https://github.com/stdlib-js/stdlib/pull/17021) _(by Debojit Dey)_
 -   [`ebbcbbd`](https://github.com/stdlib-js/stdlib/commit/ebbcbbd476c0357de490fc720e137db7b3ec9965) - **refactor:** use `constants/float32/nan` in `math/base/special/bernoullif` [(#17040)](https://github.com/stdlib-js/stdlib/pull/17040) _(by Chirag Anand)_
 -   [`6627ca6`](https://github.com/stdlib-js/stdlib/commit/6627ca6a16525cc412657f929f252243b255f694) - **docs:** update table markup [(#17047)](https://github.com/stdlib-js/stdlib/pull/17047) _(by Muhammad Haris)_
