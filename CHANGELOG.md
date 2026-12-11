@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-10)
+## Unreleased (2026-12-11)
 
 <section class="features">
 
@@ -100,6 +100,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`94f3fc9`](https://github.com/stdlib-js/stdlib/commit/94f3fc931845d71adcd95a1a54109cebce7f4168) - **docs:** fix description [(#17329)](https://github.com/stdlib-js/stdlib/pull/17329) _(by stdlib-bot)_
 -   [`6061066`](https://github.com/stdlib-js/stdlib/commit/606106681a78b03fcc7ad4a9eeb24c0afec15bb9) - **bench:** add missing `time.h` includes to C benchmarks [(#17299)](https://github.com/stdlib-js/stdlib/pull/17299) _(by Philipp Burckhardt)_
 -   [`85509d6`](https://github.com/stdlib-js/stdlib/commit/85509d62074b8044a71be25c6776efe248bc4052) - **docs:** clean-up [(#12473)](https://github.com/stdlib-js/stdlib/pull/12473) _(by Philipp Burckhardt)_
 -   [`170a8db`](https://github.com/stdlib-js/stdlib/commit/170a8db0dad8a4d899ec7c0a7068d0b641db06cb) - **refactor:** use `constants/float32/nan` in `math/base/special/atanhf` [(#17079)](https://github.com/stdlib-js/stdlib/pull/17079) _(by Chirag Anand)_
