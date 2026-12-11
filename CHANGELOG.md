@@ -100,6 +100,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`92318cc`](https://github.com/stdlib-js/stdlib/commit/92318cc16112b019467c64e778e988a827884a34) - **docs:** update namespace table of contents [(#17336)](https://github.com/stdlib-js/stdlib/pull/17336) _(by stdlib-bot)_
 -   [`94f3fc9`](https://github.com/stdlib-js/stdlib/commit/94f3fc931845d71adcd95a1a54109cebce7f4168) - **docs:** fix description [(#17329)](https://github.com/stdlib-js/stdlib/pull/17329) _(by stdlib-bot)_
 -   [`6061066`](https://github.com/stdlib-js/stdlib/commit/606106681a78b03fcc7ad4a9eeb24c0afec15bb9) - **bench:** add missing `time.h` includes to C benchmarks [(#17299)](https://github.com/stdlib-js/stdlib/pull/17299) _(by Philipp Burckhardt)_
 -   [`85509d6`](https://github.com/stdlib-js/stdlib/commit/85509d62074b8044a71be25c6776efe248bc4052) - **docs:** clean-up [(#12473)](https://github.com/stdlib-js/stdlib/pull/12473) _(by Philipp Burckhardt)_
