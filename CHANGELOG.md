@@ -100,6 +100,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`400dc7c`](https://github.com/stdlib-js/stdlib/commit/400dc7c9c4712fdc7553d41ce2c5efbe1ce3a403) - **refactor:** use `constants/float32/nan` in `math/base/special/cosf` [(#17392)](https://github.com/stdlib-js/stdlib/pull/17392) _(by Kartik)_
 -   [`689f629`](https://github.com/stdlib-js/stdlib/commit/689f6297576c83b874956c0dfaad3d4846a05bca) - **refactor:** use `constants/float32/nan` in `math/base/special/sinf` [(#17393)](https://github.com/stdlib-js/stdlib/pull/17393) _(by Kartik)_
 -   [`ee491f8`](https://github.com/stdlib-js/stdlib/commit/ee491f89a64da28a6ca4eab1d9a8bde1503a6ee8) - **refactor:** use `constants/float32/nan` in `math/base/special/tanf` [(#17394)](https://github.com/stdlib-js/stdlib/pull/17394) _(by Kartik)_
 -   [`6c883b2`](https://github.com/stdlib-js/stdlib/commit/6c883b2e90fb6d0e40e478d7f8bb0adf05482a96) - **refactor:** use `constants/float32/nan` in `math/base/special/hypotf` [(#17396)](https://github.com/stdlib-js/stdlib/pull/17396) _(by Kartik)_
