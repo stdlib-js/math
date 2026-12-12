@@ -100,6 +100,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`49f88e9`](https://github.com/stdlib-js/stdlib/commit/49f88e9a6402816d053e261f584673afae5f1ce8) - **refactor:** use `constants/float32/nan` in `math/base/special/cosdf` [(#17403)](https://github.com/stdlib-js/stdlib/pull/17403) _(by Kartik)_
 -   [`7805947`](https://github.com/stdlib-js/stdlib/commit/78059478eb198e219b63143fb7e4d384a1732a89) - **refactor:** use `constants/float32/nan` in `math/base/special/logitf` [(#17404)](https://github.com/stdlib-js/stdlib/pull/17404) _(by Kartik)_
 -   [`0a4deb4`](https://github.com/stdlib-js/stdlib/commit/0a4deb436e9d9de46b5ee5b4ef49c275f420abd7) - **refactor:** use `constants/float32/nan` in `math/base/special/sincf` [(#17405)](https://github.com/stdlib-js/stdlib/pull/17405) _(by Kartik)_
 -   [`aede152`](https://github.com/stdlib-js/stdlib/commit/aede152864e1a7f79ffdd41d7eb5152f9b4543d5) - **refactor:** use `constants/float32/nan` in `math/base/special/roundf` [(#17401)](https://github.com/stdlib-js/stdlib/pull/17401) _(by Kartik)_
