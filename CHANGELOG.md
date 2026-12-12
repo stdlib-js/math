@@ -100,6 +100,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`6c883b2`](https://github.com/stdlib-js/stdlib/commit/6c883b2e90fb6d0e40e478d7f8bb0adf05482a96) - **refactor:** use `constants/float32/nan` in `math/base/special/hypotf` [(#17396)](https://github.com/stdlib-js/stdlib/pull/17396) _(by Kartik)_
 -   [`f465b3d`](https://github.com/stdlib-js/stdlib/commit/f465b3ded4bcc118aadc7a5a374302896c0f2da3) - **refactor:** use `constants/float32/nan` in `math/base/special/log1pf` [(#17395)](https://github.com/stdlib-js/stdlib/pull/17395) _(by Kartik)_
 -   [`f8cf827`](https://github.com/stdlib-js/stdlib/commit/f8cf8277cee3ed114cdd4827d13c905949ad2c79) - **docs:** update description [(#17330)](https://github.com/stdlib-js/stdlib/pull/17330) _(by stdlib-bot)_
 -   [`92318cc`](https://github.com/stdlib-js/stdlib/commit/92318cc16112b019467c64e778e988a827884a34) - **docs:** update namespace table of contents [(#17336)](https://github.com/stdlib-js/stdlib/pull/17336) _(by stdlib-bot)_
