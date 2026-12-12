@@ -100,6 +100,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`2269287`](https://github.com/stdlib-js/stdlib/commit/22692877ba804346efc49fcbd12290ee3b5e8387) - **refactor:** use `constants/float32/nan` in `math/base/special/dirac-deltaf` [(#17416)](https://github.com/stdlib-js/stdlib/pull/17416) _(by Aniket Rana)_
 -   [`9d3787b`](https://github.com/stdlib-js/stdlib/commit/9d3787bc417a4337962a09ac0ad6c8587176090c) - **refactor:** use `constants/float32/nan` in `math/base/special/wrapf` [(#17402)](https://github.com/stdlib-js/stdlib/pull/17402) _(by Kartik)_
 -   [`49f88e9`](https://github.com/stdlib-js/stdlib/commit/49f88e9a6402816d053e261f584673afae5f1ce8) - **refactor:** use `constants/float32/nan` in `math/base/special/cosdf` [(#17403)](https://github.com/stdlib-js/stdlib/pull/17403) _(by Kartik)_
 -   [`7805947`](https://github.com/stdlib-js/stdlib/commit/78059478eb198e219b63143fb7e4d384a1732a89) - **refactor:** use `constants/float32/nan` in `math/base/special/logitf` [(#17404)](https://github.com/stdlib-js/stdlib/pull/17404) _(by Kartik)_
@@ -551,7 +552,7 @@ A total of 10 issues were closed in this release:
 
 ### Contributors
 
-A total of 45 people contributed to this release. Thank you to the following contributors:
+A total of 46 people contributed to this release. Thank you to the following contributors:
 
 -   A Sivasubramanian Manoj
 -   Aashrith-Vellampalli
@@ -559,6 +560,7 @@ A total of 45 people contributed to this release. Thank you to the following con
 -   Abdelrahim Abdelazim
 -   Akanksha Kumari
 -   Anchal Gupta
+-   Aniket Rana
 -   Arjan-P
 -   Aryan Sharma
 -   Aryan kumar
