@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-11)
+## Unreleased (2026-12-12)
 
 <section class="features">
 
@@ -100,6 +100,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`f465b3d`](https://github.com/stdlib-js/stdlib/commit/f465b3ded4bcc118aadc7a5a374302896c0f2da3) - **refactor:** use `constants/float32/nan` in `math/base/special/log1pf` [(#17395)](https://github.com/stdlib-js/stdlib/pull/17395) _(by Kartik)_
 -   [`f8cf827`](https://github.com/stdlib-js/stdlib/commit/f8cf8277cee3ed114cdd4827d13c905949ad2c79) - **docs:** update description [(#17330)](https://github.com/stdlib-js/stdlib/pull/17330) _(by stdlib-bot)_
 -   [`92318cc`](https://github.com/stdlib-js/stdlib/commit/92318cc16112b019467c64e778e988a827884a34) - **docs:** update namespace table of contents [(#17336)](https://github.com/stdlib-js/stdlib/pull/17336) _(by stdlib-bot)_
 -   [`94f3fc9`](https://github.com/stdlib-js/stdlib/commit/94f3fc931845d71adcd95a1a54109cebce7f4168) - **docs:** fix description [(#17329)](https://github.com/stdlib-js/stdlib/pull/17329) _(by stdlib-bot)_
