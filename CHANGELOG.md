@@ -100,6 +100,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`963c77b`](https://github.com/stdlib-js/stdlib/commit/963c77b0686ecf6e7b281782797697637f7236a4) - **refactor:** use `constants/float32/nan` in `math/base/special/binomcoeff` [(#17487)](https://github.com/stdlib-js/stdlib/pull/17487) _(by Kartik)_
 -   [`4ccd68f`](https://github.com/stdlib-js/stdlib/commit/4ccd68faa1f1ef4960b25d128f862137fe7332fd) - **refactor:** use `constants/float32/nan` in `math/base/special/trigammaf` [(#17488)](https://github.com/stdlib-js/stdlib/pull/17488) _(by Kartik)_
 -   [`df6cb1d`](https://github.com/stdlib-js/stdlib/commit/df6cb1d1ac136876e34c7d558b7334b69257f219) - **refactor:** use `constants/float32/nan` in `math/base/special/factoriallnf` [(#17489)](https://github.com/stdlib-js/stdlib/pull/17489) _(by Kartik)_
 -   [`e6fec1e`](https://github.com/stdlib-js/stdlib/commit/e6fec1e4d91dc8e2b143144543e9825ee7a90a54) - **refactor:** use `constants/float32/nan` in `math/base/special/sindf` [(#17491)](https://github.com/stdlib-js/stdlib/pull/17491) _(by Kartik)_
