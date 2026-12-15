@@ -100,6 +100,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`df6cb1d`](https://github.com/stdlib-js/stdlib/commit/df6cb1d1ac136876e34c7d558b7334b69257f219) - **refactor:** use `constants/float32/nan` in `math/base/special/factoriallnf` [(#17489)](https://github.com/stdlib-js/stdlib/pull/17489) _(by Kartik)_
 -   [`e6fec1e`](https://github.com/stdlib-js/stdlib/commit/e6fec1e4d91dc8e2b143144543e9825ee7a90a54) - **refactor:** use `constants/float32/nan` in `math/base/special/sindf` [(#17491)](https://github.com/stdlib-js/stdlib/pull/17491) _(by Kartik)_
 -   [`a424da5`](https://github.com/stdlib-js/stdlib/commit/a424da5e7e3a5cd82e4040477b6caa4b1c566ca0) - **refactor:** use `constants/float64/nan` in `math/base/special/betaincinv` [(#17492)](https://github.com/stdlib-js/stdlib/pull/17492) _(by Kartik)_
 -   [`2269287`](https://github.com/stdlib-js/stdlib/commit/22692877ba804346efc49fcbd12290ee3b5e8387) - **refactor:** use `constants/float32/nan` in `math/base/special/dirac-deltaf` [(#17416)](https://github.com/stdlib-js/stdlib/pull/17416) _(by Aniket Rana)_
