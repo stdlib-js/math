@@ -100,6 +100,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`9c6177c`](https://github.com/stdlib-js/stdlib/commit/9c6177cc2a72480b2e284c34361cf6bc4e6e5ad6) - **chore:** clean-up [(#17547)](https://github.com/stdlib-js/stdlib/pull/17547) _(by Philipp Burckhardt)_
 -   [`2b4ba0b`](https://github.com/stdlib-js/stdlib/commit/2b4ba0baa5c524bff8de7d3836a8d13e4bc72c3c) - **docs:** update related packages sections [(#17553)](https://github.com/stdlib-js/stdlib/pull/17553) _(by stdlib-bot)_
 -   [`963c77b`](https://github.com/stdlib-js/stdlib/commit/963c77b0686ecf6e7b281782797697637f7236a4) - **refactor:** use `constants/float32/nan` in `math/base/special/binomcoeff` [(#17487)](https://github.com/stdlib-js/stdlib/pull/17487) _(by Kartik)_
 -   [`4ccd68f`](https://github.com/stdlib-js/stdlib/commit/4ccd68faa1f1ef4960b25d128f862137fe7332fd) - **refactor:** use `constants/float32/nan` in `math/base/special/trigammaf` [(#17488)](https://github.com/stdlib-js/stdlib/pull/17488) _(by Kartik)_
