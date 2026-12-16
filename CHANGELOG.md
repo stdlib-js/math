@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-15)
+## Unreleased (2026-12-16)
 
 <section class="features">
 
@@ -100,6 +100,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`2b4ba0b`](https://github.com/stdlib-js/stdlib/commit/2b4ba0baa5c524bff8de7d3836a8d13e4bc72c3c) - **docs:** update related packages sections [(#17553)](https://github.com/stdlib-js/stdlib/pull/17553) _(by stdlib-bot)_
 -   [`963c77b`](https://github.com/stdlib-js/stdlib/commit/963c77b0686ecf6e7b281782797697637f7236a4) - **refactor:** use `constants/float32/nan` in `math/base/special/binomcoeff` [(#17487)](https://github.com/stdlib-js/stdlib/pull/17487) _(by Kartik)_
 -   [`4ccd68f`](https://github.com/stdlib-js/stdlib/commit/4ccd68faa1f1ef4960b25d128f862137fe7332fd) - **refactor:** use `constants/float32/nan` in `math/base/special/trigammaf` [(#17488)](https://github.com/stdlib-js/stdlib/pull/17488) _(by Kartik)_
 -   [`df6cb1d`](https://github.com/stdlib-js/stdlib/commit/df6cb1d1ac136876e34c7d558b7334b69257f219) - **refactor:** use `constants/float32/nan` in `math/base/special/factoriallnf` [(#17489)](https://github.com/stdlib-js/stdlib/pull/17489) _(by Kartik)_
