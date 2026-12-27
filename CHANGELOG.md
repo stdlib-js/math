@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-23)
+## Unreleased (2026-12-27)
 
 <section class="features">
 
@@ -100,6 +100,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`8b6d3a9`](https://github.com/stdlib-js/stdlib/commit/8b6d3a9e84e9bf9a504707ae99da5a7315d56c56) - **refactor:** use `constants/float64/nan` in `math/base/special/fibonacci` [(#12154)](https://github.com/stdlib-js/stdlib/pull/12154) _(by Puneet Dixit)_
 -   [`b704d45`](https://github.com/stdlib-js/stdlib/commit/b704d45aee2027766c60968d4310e2b456d5c6f6) - **refactor:** use `constants/float32/nan` in `math/base/special/acosf` [(#17879)](https://github.com/stdlib-js/stdlib/pull/17879) _(by Devansh Patel)_
 -   [`11c6610`](https://github.com/stdlib-js/stdlib/commit/11c661074371279cc345949f14fa25c1e84073ca) - **chore:** clean-up [(#17562)](https://github.com/stdlib-js/stdlib/pull/17562) _(by Philipp Burckhardt)_
 -   [`59896a8`](https://github.com/stdlib-js/stdlib/commit/59896a8eb837f3830751da31c71b84725f26edd6) - **docs:** update related packages sections [(#17587)](https://github.com/stdlib-js/stdlib/pull/17587) _(by stdlib-bot)_
@@ -564,7 +565,7 @@ A total of 10 issues were closed in this release:
 
 ### Contributors
 
-A total of 46 people contributed to this release. Thank you to the following contributors:
+A total of 47 people contributed to this release. Thank you to the following contributors:
 
 -   A Sivasubramanian Manoj
 -   Aashrith-Vellampalli
@@ -601,6 +602,7 @@ A total of 46 people contributed to this release. Thank you to the following con
 -   Om-A-osc
 -   Philipp Burckhardt
 -   Puneet Deshwani
+-   Puneet Dixit
 -   Rohit R Bhat
 -   Tanu Saini
 -   Uday Gund
