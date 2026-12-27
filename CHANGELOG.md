@@ -70,6 +70,7 @@
 
 ### Bug Fixes
 
+-   [`f0db383`](https://github.com/stdlib-js/stdlib/commit/f0db3834d26d59377446e1e1b5491b6a861046e6) - correct argument-reduction thresholds in `math/base/special/log1p` [(#17786)](https://github.com/stdlib-js/stdlib/pull/17786)
 -   [`7271dd6`](https://github.com/stdlib-js/stdlib/commit/7271dd6a16bce56365bc430fe925908b9ff55ebc) - preserve sign in `math/base/special/{ceil2,floor2}` [(#15686)](https://github.com/stdlib-js/stdlib/pull/15686)
 -   [`85d7c62`](https://github.com/stdlib-js/stdlib/commit/85d7c6294a488b7f21489da662c71504486a0f10) - preserve sign
 -   [`8c521ed`](https://github.com/stdlib-js/stdlib/commit/8c521ed7a2aeeffd28bf6ab2fc01452d1aa521cc) - preserve sign when rounding the smallest subnormal [(#15667)](https://github.com/stdlib-js/stdlib/pull/15667)
@@ -86,9 +87,9 @@
 
 ### Closed Issues
 
-A total of 10 issues were closed in this release:
+A total of 11 issues were closed in this release:
 
-[#2089](https://github.com/stdlib-js/stdlib/issues/2089), [#10846](https://github.com/stdlib-js/stdlib/issues/10846), [#12163](https://github.com/stdlib-js/stdlib/issues/12163), [#13033](https://github.com/stdlib-js/stdlib/issues/13033), [#13113](https://github.com/stdlib-js/stdlib/issues/13113), [#13157](https://github.com/stdlib-js/stdlib/issues/13157), [#15666](https://github.com/stdlib-js/stdlib/issues/15666), [#16586](https://github.com/stdlib-js/stdlib/issues/16586), [#16783](https://github.com/stdlib-js/stdlib/issues/16783), [#16919](https://github.com/stdlib-js/stdlib/issues/16919)
+[#2089](https://github.com/stdlib-js/stdlib/issues/2089), [#10846](https://github.com/stdlib-js/stdlib/issues/10846), [#12163](https://github.com/stdlib-js/stdlib/issues/12163), [#13033](https://github.com/stdlib-js/stdlib/issues/13033), [#13113](https://github.com/stdlib-js/stdlib/issues/13113), [#13157](https://github.com/stdlib-js/stdlib/issues/13157), [#15666](https://github.com/stdlib-js/stdlib/issues/15666), [#16586](https://github.com/stdlib-js/stdlib/issues/16586), [#16783](https://github.com/stdlib-js/stdlib/issues/16783), [#16919](https://github.com/stdlib-js/stdlib/issues/16919), [#17785](https://github.com/stdlib-js/stdlib/issues/17785)
 
 </section>
 
@@ -100,6 +101,7 @@ A total of 10 issues were closed in this release:
 
 <details>
 
+-   [`f0db383`](https://github.com/stdlib-js/stdlib/commit/f0db3834d26d59377446e1e1b5491b6a861046e6) - **fix:** correct argument-reduction thresholds in `math/base/special/log1p` [(#17786)](https://github.com/stdlib-js/stdlib/pull/17786) _(by Dhruv Sengar)_
 -   [`8b6d3a9`](https://github.com/stdlib-js/stdlib/commit/8b6d3a9e84e9bf9a504707ae99da5a7315d56c56) - **refactor:** use `constants/float64/nan` in `math/base/special/fibonacci` [(#12154)](https://github.com/stdlib-js/stdlib/pull/12154) _(by Puneet Dixit)_
 -   [`b704d45`](https://github.com/stdlib-js/stdlib/commit/b704d45aee2027766c60968d4310e2b456d5c6f6) - **refactor:** use `constants/float32/nan` in `math/base/special/acosf` [(#17879)](https://github.com/stdlib-js/stdlib/pull/17879) _(by Devansh Patel)_
 -   [`11c6610`](https://github.com/stdlib-js/stdlib/commit/11c661074371279cc345949f14fa25c1e84073ca) - **chore:** clean-up [(#17562)](https://github.com/stdlib-js/stdlib/pull/17562) _(by Philipp Burckhardt)_
@@ -565,7 +567,7 @@ A total of 10 issues were closed in this release:
 
 ### Contributors
 
-A total of 47 people contributed to this release. Thank you to the following contributors:
+A total of 48 people contributed to this release. Thank you to the following contributors:
 
 -   A Sivasubramanian Manoj
 -   Aashrith-Vellampalli
@@ -583,6 +585,7 @@ A total of 47 people contributed to this release. Thank you to the following con
 -   Debojit Dey
 -   Deepanshu-Mehta
 -   Devansh Patel
+-   Dhruv Sengar
 -   Divyanshu
 -   Gunj Joshi
 -   Hayabusa
