@@ -101,6 +101,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`6d13f68`](https://github.com/stdlib-js/stdlib/commit/6d13f68f60012758043bac34c6f9a8b337a61380) - **refactor:** use `constants/float32/nan` in `math/base/special/log10f` [(#17901)](https://github.com/stdlib-js/stdlib/pull/17901) _(by Devansh jain)_
 -   [`5d36a98`](https://github.com/stdlib-js/stdlib/commit/5d36a98419edd6a50adbee4348999147437ce2f0) - **refactor:** use `constants/float64/nan` in `math/base/special/polygamma` [(#17918)](https://github.com/stdlib-js/stdlib/pull/17918) _(by Devansh Patel)_
 -   [`0bf09b0`](https://github.com/stdlib-js/stdlib/commit/0bf09b0b7086d51e56fd1910f60384ae0a43e59d) - **refactor:** use `constants/float32/nan` in `math/base/special/pdifff` [(#17992)](https://github.com/stdlib-js/stdlib/pull/17992) _(by Aryan Bansal)_
 -   [`f0db383`](https://github.com/stdlib-js/stdlib/commit/f0db3834d26d59377446e1e1b5491b6a861046e6) - **fix:** correct argument-reduction thresholds in `math/base/special/log1p` [(#17786)](https://github.com/stdlib-js/stdlib/pull/17786) _(by Dhruv Sengar)_
@@ -569,7 +570,7 @@ A total of 11 issues were closed in this release:
 
 ### Contributors
 
-A total of 49 people contributed to this release. Thank you to the following contributors:
+A total of 50 people contributed to this release. Thank you to the following contributors:
 
 -   A Sivasubramanian Manoj
 -   Aashrith-Vellampalli
@@ -588,6 +589,7 @@ A total of 49 people contributed to this release. Thank you to the following con
 -   Debojit Dey
 -   Deepanshu-Mehta
 -   Devansh Patel
+-   Devansh jain
 -   Dhruv Sengar
 -   Divyanshu
 -   Gunj Joshi
