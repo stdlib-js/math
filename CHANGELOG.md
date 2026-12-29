@@ -101,6 +101,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`5d36a98`](https://github.com/stdlib-js/stdlib/commit/5d36a98419edd6a50adbee4348999147437ce2f0) - **refactor:** use `constants/float64/nan` in `math/base/special/polygamma` [(#17918)](https://github.com/stdlib-js/stdlib/pull/17918) _(by Devansh Patel)_
 -   [`0bf09b0`](https://github.com/stdlib-js/stdlib/commit/0bf09b0b7086d51e56fd1910f60384ae0a43e59d) - **refactor:** use `constants/float32/nan` in `math/base/special/pdifff` [(#17992)](https://github.com/stdlib-js/stdlib/pull/17992) _(by Aryan Bansal)_
 -   [`f0db383`](https://github.com/stdlib-js/stdlib/commit/f0db3834d26d59377446e1e1b5491b6a861046e6) - **fix:** correct argument-reduction thresholds in `math/base/special/log1p` [(#17786)](https://github.com/stdlib-js/stdlib/pull/17786) _(by Dhruv Sengar)_
 -   [`8b6d3a9`](https://github.com/stdlib-js/stdlib/commit/8b6d3a9e84e9bf9a504707ae99da5a7315d56c56) - **refactor:** use `constants/float64/nan` in `math/base/special/fibonacci` [(#12154)](https://github.com/stdlib-js/stdlib/pull/12154) _(by Puneet Dixit)_
