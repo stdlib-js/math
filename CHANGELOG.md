@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-29)
+## Unreleased (2026-12-31)
 
 <section class="features">
 
@@ -101,6 +101,7 @@ A total of 11 issues were closed in this release:
 
 <details>
 
+-   [`2c4fdbe`](https://github.com/stdlib-js/stdlib/commit/2c4fdbe5b4fddf3c2f9000958cb0c1dce6abc099) - **docs:** update related packages sections [(#18094)](https://github.com/stdlib-js/stdlib/pull/18094) _(by stdlib-bot)_
 -   [`f3c58da`](https://github.com/stdlib-js/stdlib/commit/f3c58dac2e169f31ec9c66c28621bb972fd42805) - **docs:** fix incorrect outputs and broken examples [(#17827)](https://github.com/stdlib-js/stdlib/pull/17827) _(by Abhay Siri A M)_
 -   [`6d13f68`](https://github.com/stdlib-js/stdlib/commit/6d13f68f60012758043bac34c6f9a8b337a61380) - **refactor:** use `constants/float32/nan` in `math/base/special/log10f` [(#17901)](https://github.com/stdlib-js/stdlib/pull/17901) _(by Devansh jain)_
 -   [`5d36a98`](https://github.com/stdlib-js/stdlib/commit/5d36a98419edd6a50adbee4348999147437ce2f0) - **refactor:** use `constants/float64/nan` in `math/base/special/polygamma` [(#17918)](https://github.com/stdlib-js/stdlib/pull/17918) _(by Devansh Patel)_
