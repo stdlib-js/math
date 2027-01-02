@@ -70,6 +70,7 @@
 
 ### Bug Fixes
 
+-   [`ab70d0e`](https://github.com/stdlib-js/stdlib/commit/ab70d0eaa5ce27255a6a848cc26b5559a8c1029d) - correct argument positions and values in error messages [(#18135)](https://github.com/stdlib-js/stdlib/pull/18135)
 -   [`8a50bf7`](https://github.com/stdlib-js/stdlib/commit/8a50bf7fac32d3126577fabde29e13b6a10101ce) - correct `CK[3]` coefficient in `math/base/special/gammaincinv` [(#17078)](https://github.com/stdlib-js/stdlib/pull/17078)
 -   [`a1fe2e5`](https://github.com/stdlib-js/stdlib/commit/a1fe2e5f3f2bada30e029fee5f814d45287536ec) - validate arguments on zero inputs and apply float32 rounding [(#18074)](https://github.com/stdlib-js/stdlib/pull/18074)
 -   [`f0db383`](https://github.com/stdlib-js/stdlib/commit/f0db3834d26d59377446e1e1b5491b6a861046e6) - correct argument-reduction thresholds in `math/base/special/log1p` [(#17786)](https://github.com/stdlib-js/stdlib/pull/17786)
@@ -103,6 +104,7 @@ A total of 12 issues were closed in this release:
 
 <details>
 
+-   [`ab70d0e`](https://github.com/stdlib-js/stdlib/commit/ab70d0eaa5ce27255a6a848cc26b5559a8c1029d) - **fix:** correct argument positions and values in error messages [(#18135)](https://github.com/stdlib-js/stdlib/pull/18135) _(by Uday Gund)_
 -   [`529bef9`](https://github.com/stdlib-js/stdlib/commit/529bef913e05d1a2813ee75614c46e18378934e8) - **chore:** clean-up [(#18104)](https://github.com/stdlib-js/stdlib/pull/18104) _(by Philipp Burckhardt)_
 -   [`9f7a30c`](https://github.com/stdlib-js/stdlib/commit/9f7a30c5bef5739118c8621c3f0ecbe57ae26229) - **docs:** update related packages sections [(#18189)](https://github.com/stdlib-js/stdlib/pull/18189) _(by stdlib-bot)_
 -   [`8a50bf7`](https://github.com/stdlib-js/stdlib/commit/8a50bf7fac32d3126577fabde29e13b6a10101ce) - **fix:** correct `CK[3]` coefficient in `math/base/special/gammaincinv` [(#17078)](https://github.com/stdlib-js/stdlib/pull/17078) _(by Uday Gund)_
