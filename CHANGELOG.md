@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-31)
+## Unreleased (2027-01-02)
 
 <section class="features">
 
@@ -103,6 +103,7 @@ A total of 12 issues were closed in this release:
 
 <details>
 
+-   [`9f7a30c`](https://github.com/stdlib-js/stdlib/commit/9f7a30c5bef5739118c8621c3f0ecbe57ae26229) - **docs:** update related packages sections [(#18189)](https://github.com/stdlib-js/stdlib/pull/18189) _(by stdlib-bot)_
 -   [`8a50bf7`](https://github.com/stdlib-js/stdlib/commit/8a50bf7fac32d3126577fabde29e13b6a10101ce) - **fix:** correct `CK[3]` coefficient in `math/base/special/gammaincinv` [(#17078)](https://github.com/stdlib-js/stdlib/pull/17078) _(by Uday Gund)_
 -   [`a1fe2e5`](https://github.com/stdlib-js/stdlib/commit/a1fe2e5f3f2bada30e029fee5f814d45287536ec) - **fix:** validate arguments on zero inputs and apply float32 rounding [(#18074)](https://github.com/stdlib-js/stdlib/pull/18074) _(by Prince Pandey)_
 -   [`2c4fdbe`](https://github.com/stdlib-js/stdlib/commit/2c4fdbe5b4fddf3c2f9000958cb0c1dce6abc099) - **docs:** update related packages sections [(#18094)](https://github.com/stdlib-js/stdlib/pull/18094) _(by stdlib-bot)_
